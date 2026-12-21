@@ -1,0 +1,6 @@
+{
+  "name": "CIVIL AI",
+  "description": "Intelligent civil engineering platform — explore architectural workflows, live engineering calculators, BOQ generation, and project plans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

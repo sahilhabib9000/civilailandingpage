@@ -1,0 +1,9 @@
+{
+  "name": "civilailandingpage",
+  "compatibility_date": "2027-01-01",
+  "preview_urls": true,
+  "assets": {
+    "directory": "./dist"
+  },
+  "previews": {}
+}

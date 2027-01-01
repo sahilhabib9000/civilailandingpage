@@ -65,7 +65,7 @@ export interface PlanTier {
 
 export const ASSETS = {
   heroClouds: '/src/assets/images/civil_hero_clouds_1797861078102.jpg',
-  aerialMasterplan: 'https://ajayconstructions.homes/images/hero_construction.png',
+  aerialMasterplan: '/src/assets/images/civil-active-480.jpg',
   towerElevation: '/src/assets/images/civil_tower_elevation_1797861080382.jpg',
   floorplanBackdrop: '/src/assets/images/civil_floorplan_backdrop_1797861079661.jpg',
 } as const;

@@ -102,7 +102,7 @@ export default function HeroJourney({ onExploreTower }: HeroJourneyProps) {
         >
           <img
             src={ASSETS.aerialMasterplan}
-            alt="High-altitude aerial view of a circular master-planned urban infrastructure district"
+            alt="Active steel-frame building construction site with workers and a tower crane"
             referrerPolicy="no-referrer"
             className="h-full w-full object-cover object-center"
           />

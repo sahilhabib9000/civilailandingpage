@@ -113,10 +113,22 @@ export default function HeroJourney({ onExploreTower }: HeroJourneyProps) {
       aria-label="CIVIL AI landing page introduction"
     >
       <div className="sticky top-0 flex h-screen w-full items-center justify-center overflow-hidden bg-[#101820]">
-        <div
-          className="relative aspect-[1648/927] w-[min(100vw,177.78vh)] max-h-screen overflow-hidden"
-          style={{ maxHeight: '100vh' }}
-        >
+        <div className="relative h-full w-full overflow-hidden bg-[#101820]">
+          {/* Soft full-screen backdrop fills any aspect-ratio space without cropping the complete hero artwork. */}
+          <img
+            src={sunsetHero}
+            alt=""
+            aria-hidden="true"
+            className={`absolute inset-0 h-full w-full scale-110 object-cover blur-2xl opacity-35 transition-opacity duration-500 ${activeSlide === 0 ? 'opacity-35' : 'opacity-0'}`}
+            draggable={false}
+          />
+          <img
+            src={aiHero}
+            alt=""
+            aria-hidden="true"
+            className={`absolute inset-0 h-full w-full scale-110 object-cover blur-2xl opacity-35 transition-opacity duration-500 ${activeSlide === 1 ? 'opacity-35' : 'opacity-0'}`}
+            draggable={false}
+          />
           <img
             src={sunsetHero}
             alt="CIVIL AI landing page: Build Smarter. Build Better. Modern construction site at sunset."

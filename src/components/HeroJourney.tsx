@@ -114,31 +114,17 @@ export default function HeroJourney({ onExploreTower }: HeroJourneyProps) {
     >
       <div className="sticky top-0 flex h-screen w-full items-center justify-center overflow-hidden bg-[#101820]">
         <div className="relative h-full w-full overflow-hidden bg-[#101820]">
-          {/* Soft full-screen backdrop fills any aspect-ratio space without cropping the complete hero artwork. */}
-          <img
-            src={sunsetHero}
-            alt=""
-            aria-hidden="true"
-            className={`absolute inset-0 h-full w-full scale-110 object-cover blur-2xl opacity-35 transition-opacity duration-500 ${activeSlide === 0 ? 'opacity-35' : 'opacity-0'}`}
-            draggable={false}
-          />
-          <img
-            src={aiHero}
-            alt=""
-            aria-hidden="true"
-            className={`absolute inset-0 h-full w-full scale-110 object-cover blur-2xl opacity-35 transition-opacity duration-500 ${activeSlide === 1 ? 'opacity-35' : 'opacity-0'}`}
-            draggable={false}
-          />
+          {/* Stretch each original hero image to the full viewport: no blur, no side gaps, no cropping. */}
           <img
             src={sunsetHero}
             alt="CIVIL AI landing page: Build Smarter. Build Better. Modern construction site at sunset."
-            className={`absolute inset-0 h-full w-full object-contain transition-opacity duration-500 ${activeSlide === 0 ? 'opacity-100' : 'pointer-events-none opacity-0'}`}
+            className={`absolute inset-0 h-full w-full object-fill transition-opacity duration-500 ${activeSlide === 0 ? 'opacity-100' : 'pointer-events-none opacity-0'}`}
             draggable={false}
           />
           <img
             src={aiHero}
             alt="CIVIL AI landing page: Plan. Design. Build. Smarter with AI, with free engineering calculators."
-            className={`absolute inset-0 h-full w-full object-contain transition-opacity duration-500 ${activeSlide === 1 ? 'opacity-100' : 'pointer-events-none opacity-0'}`}
+            className={`absolute inset-0 h-full w-full object-fill transition-opacity duration-500 ${activeSlide === 1 ? 'opacity-100' : 'pointer-events-none opacity-0'}`}
             draggable={false}
           />
 

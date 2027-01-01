@@ -141,7 +141,7 @@ export default function HeroJourney({ onExploreTower }: HeroJourneyProps) {
             type="button"
             onClick={() => jumpToSlide(0)}
             aria-label="Show first landing page image"
-            className="absolute left-[1.5%] top-[86%] z-30 flex h-[8%] w-[5%] items-center justify-center rounded-full bg-transparent text-transparent hover:bg-sky-400/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-500"
+            className={`absolute left-[1.5%] z-30 flex h-[8%] w-[5%] items-center justify-center rounded-full bg-transparent text-transparent hover:bg-sky-400/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-500 ${activeSlide === 0 ? "top-[86%]" : "pointer-events-none hidden"}`}
           >
             <ChevronLeft className="h-6 w-6 opacity-0" />
           </button>
@@ -149,7 +149,7 @@ export default function HeroJourney({ onExploreTower }: HeroJourneyProps) {
             type="button"
             onClick={() => jumpToSlide(1)}
             aria-label="Show second landing page image"
-            className="absolute right-[1.5%] top-[86%] z-30 flex h-[8%] w-[5%] items-center justify-center rounded-full bg-transparent text-transparent hover:bg-sky-400/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-500"
+            className={`absolute right-[1.5%] z-30 flex h-[8%] w-[5%] items-center justify-center rounded-full bg-transparent text-transparent hover:bg-sky-400/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-500 ${activeSlide === 0 ? "top-[86%]" : "top-[41%]"}`}
           >
             <ChevronRight className="h-6 w-6 opacity-0" />
           </button>

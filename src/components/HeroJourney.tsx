@@ -1,4 +1,6 @@
 import { ChevronLeft, ChevronRight } from 'lucide-react';
+import sunsetHero from '../assets/images/Build Smarter at Sunset-1.png';
+import aiHero from '../assets/images/Build Smarter with AI-2.png';
 import { useEffect, useRef, useState } from 'react';
 
 interface HeroJourneyProps {
@@ -116,13 +118,13 @@ export default function HeroJourney({ onExploreTower }: HeroJourneyProps) {
           style={{ maxHeight: '100vh' }}
         >
           <img
-            src="/src/assets/images/Build%20Smarter%20at%20Sunset-1.png"
+            src={sunsetHero}
             alt="CIVIL AI landing page: Build Smarter. Build Better. Modern construction site at sunset."
             className={`absolute inset-0 h-full w-full object-contain transition-opacity duration-500 ${activeSlide === 0 ? 'opacity-100' : 'pointer-events-none opacity-0'}`}
             draggable={false}
           />
           <img
-            src="/src/assets/images/Build%20Smarter%20with%20AI-2.png"
+            src={aiHero}
             alt="CIVIL AI landing page: Plan. Design. Build. Smarter with AI, with free engineering calculators."
             className={`absolute inset-0 h-full w-full object-contain transition-opacity duration-500 ${activeSlide === 1 ? 'opacity-100' : 'pointer-events-none opacity-0'}`}
             draggable={false}

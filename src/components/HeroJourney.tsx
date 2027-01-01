@@ -20,27 +20,11 @@ type Hotspot = {
 };
 
 const firstHotspots: Hotspot[] = [
-  { label: 'CIVIL AI home', href: '#overview', left: '2.5%', top: '1%', width: '18%', height: '9%' },
-  { label: 'Home', href: '#overview', left: '28.5%', top: '1%', width: '7%', height: '9%' },
-  { label: 'Tools', href: '#calculators', left: '36.5%', top: '1%', width: '7%', height: '9%' },
-  { label: 'Premium', href: '#plans', left: '44.5%', top: '1%', width: '9%', height: '9%' },
-  { label: 'About', href: '#live-building', left: '54.5%', top: '1%', width: '7%', height: '9%' },
-  { label: 'Contact', href: '#contact', left: '61.5%', top: '1%', width: '8%', height: '9%' },
-  { label: 'Login', href: LOGIN_URL, left: '89.5%', top: '1%', width: '9.5%', height: '9%' },
   { label: 'Explore our tools', href: '#calculators', left: '2.5%', top: '67%', width: '18%', height: '9%' },
   { label: 'Watch demo', href: '#live-building', left: '21%', top: '67%', width: '14%', height: '9%' },
 ];
 
 const secondHotspots: Hotspot[] = [
-  { label: 'CIVIL AI home', href: '#overview', left: '2.5%', top: '1%', width: '18%', height: '10%' },
-  { label: 'Home', href: '#overview', left: '27%', top: '1%', width: '7%', height: '9%' },
-  { label: 'Tools', href: '#calculators', left: '35.5%', top: '1%', width: '7%', height: '9%' },
-  { label: 'Premium', href: '#plans', left: '43%', top: '1%', width: '8%', height: '9%' },
-  { label: 'About', href: '#live-building', left: '51.5%', top: '1%', width: '6%', height: '9%' },
-  { label: 'Support', href: '#contact', left: '57.5%', top: '1%', width: '7%', height: '9%' },
-  { label: 'Contact', href: '#contact', left: '65%', top: '1%', width: '7%', height: '9%' },
-  { label: 'Login', href: LOGIN_URL, left: '77%', top: '1%', width: '8%', height: '9%' },
-  { label: 'Get started free', href: APP_URL, left: '86%', top: '1%', width: '12%', height: '9%' },
   { label: 'Explore free tools', href: '#calculators', left: '2.5%', top: '61%', width: '18%', height: '10%' },
   { label: 'Watch demo', href: '#live-building', left: '21%', top: '61%', width: '15%', height: '10%' },
   { label: 'Concrete calculator', href: '#calculators', left: '2.5%', top: '88%', width: '18%', height: '10%' },

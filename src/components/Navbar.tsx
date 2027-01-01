@@ -19,7 +19,7 @@ export default function Navbar({ onOpenTools }: NavbarProps) {
 
   useEffect(() => {
     const handleScroll = () => {
-      setScrolled(window.scrollY > 80);
+      setScrolled(window.scrollY > Math.max(80, window.innerHeight * 0.95));
     };
     handleScroll();
     window.addEventListener('scroll', handleScroll, { passive: true });

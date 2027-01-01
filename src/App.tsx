@@ -6,7 +6,6 @@ import BuildingDetailsDrawer, {
 import ContactFooter from './components/ContactFooter';
 import HeroJourney from './components/HeroJourney';
 import LiveBuilding3D from './components/LiveBuilding3D';
-import Navbar from './components/Navbar';
 import TowerExplorer from './components/TowerExplorer';
 import WorkflowsAndPlans from './components/WorkflowsAndPlans';
 import {
@@ -101,7 +100,6 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-[#0A0F12] text-[#F4F1EA]">
-      <Navbar onOpenTools={() => scrollToId('calculators')} />
 
       <main>
         <HeroJourney onExploreTower={() => scrollToId('live-building')} />

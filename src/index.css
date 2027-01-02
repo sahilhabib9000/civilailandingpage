@@ -10,8 +10,8 @@
   html {
     scroll-behavior: smooth;
     font-family: var(--font-sans);
-    background-color: #EAF2F5;
-    color: #18313D;
+    background-color: #EAE9E2;
+    color: #303631;
   }
 
   h1,
@@ -33,18 +33,18 @@
 
 /* Subtle architectural grid background for drafting sheets */
 .drafting-paper {
-  background-color: #f7f5f0;
+  background-color: #f5f3ed;
   background-image:
-    linear-gradient(to right, rgba(24, 26, 24, 0.045) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(24, 26, 24, 0.045) 1px, transparent 1px);
+    linear-gradient(to right, rgba(48, 54, 49, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(48, 54, 49, 0.045) 1px, transparent 1px);
   background-size: 28px 28px;
 }
 
-/* Subtle architectural blueprint grid for dark canvas */
+/* Subtle architectural grid for technical canvas */
 .blueprint-grid {
   background-image:
-    linear-gradient(to right, rgba(244, 241, 234, 0.04) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(244, 241, 234, 0.04) 1px, transparent 1px);
+    linear-gradient(to right, rgba(245, 243, 237, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(245, 243, 237, 0.04) 1px, transparent 1px);
   background-size: 40px 40px;
 }
 
@@ -90,28 +90,35 @@
   }
 }
 
-
-/* CIVIL AI accessible warm-stone palette */
-html,
-body {
-  background-color: #e8e4da !important;
-  color: #1d303b !important;
+/* CIVIL AI natural-world palette: concrete, limestone, charcoal and restrained olive */
+:root {
+  color-scheme: light;
+  --civil-page: #eae9e2;
+  --civil-surface: #f7f5ef;
+  --civil-text: #303631;
+  --civil-muted: #666b62;
+  --civil-accent: #68775b;
+  --civil-earth: #a47758;
+  --civil-border: #d1d0c7;
 }
 
+html,
+body,
 #root > div {
-  background-color: #e8e4da !important;
-  color: #1d303b !important;
+  background-color: var(--civil-page) !important;
+  color: var(--civil-text) !important;
 }
 
 [class~="bg-[#EAF2F5]"],
 [class~="bg-[#F4F7F8]"],
-[class~="bg-[#E1EBEF]"] {
-  background-color: #e8e4da !important;
+[class~="bg-[#E1EBEF]"],
+[class~="bg-[#e8f3f8]"] {
+  background-color: var(--civil-page) !important;
 }
 
 [class~="text-[#18313D]"],
 [class~="text-[#181A18]"] {
-  color: #1d303b !important;
+  color: var(--civil-text) !important;
 }
 
 [class~="text-[#9BA7AF]"],
@@ -120,28 +127,28 @@ body {
 [class~="text-[#CBD4DA]"],
 [class~="text-[#D5DCE0]"],
 [class~="text-[#66737B]"] {
-  color: #40535d !important;
+  color: var(--civil-muted) !important;
 }
 
 [class~="text-[#7DD3FC]"],
 [class~="text-[#38BDF8]"] {
-  color: #087e88 !important;
+  color: var(--civil-accent) !important;
 }
 
 [class~="text-[#D8E6EA]"] {
-  color: #526c75 !important;
+  color: #596653 !important;
 }
 
 [class~="border-white/10"],
 [class~="border-white/12"],
 [class~="border-white/15"],
 [class~="border-white/25"] {
-  border-color: #c8c2b6 !important;
+  border-color: var(--civil-border) !important;
 }
 
 .drafting-paper {
-  background-color: #f4f1e9;
+  background-color: var(--civil-surface) !important;
   background-image:
-    linear-gradient(to right, rgba(29, 48, 59, 0.055) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(29, 48, 59, 0.055) 1px, transparent 1px);
+    linear-gradient(to right, rgba(48, 54, 49, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(48, 54, 49, 0.045) 1px, transparent 1px);
 }

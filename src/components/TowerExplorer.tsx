@@ -66,7 +66,7 @@ export default function TowerExplorer({
   return (
     <section
       id="explorer"
-      className="no-print relative overflow-hidden border-t border-white/10 bg-[#070B0E] py-20 lg:py-28"
+      className="no-print relative overflow-hidden border-t border-white/10 bg-[#F4F7F8] py-20 lg:py-28"
     >
       <div className="mx-auto max-w-[1440px] px-6 lg:px-12">
         {/* Section Header + Mode Switcher */}
@@ -75,7 +75,7 @@ export default function TowerExplorer({
             <p className="text-xs font-medium tracking-[0.22em] text-[#7DD3FC] uppercase">
               {buildingMeta.name} · {buildingMeta.location}
             </p>
-            <h2 className="mt-3 font-serif text-[clamp(2.25rem,4.5vw,3.75rem)] leading-[1.03] font-normal text-[#F4F1EA]">
+            <h2 className="mt-3 font-serif text-[clamp(2.25rem,4.5vw,3.75rem)] leading-[1.03] font-normal text-[#18313D]">
               {buildingMeta.tagline}
             </h2>
           </div>
@@ -90,8 +90,8 @@ export default function TowerExplorer({
               }}
               className={`inline-flex items-center gap-2 whitespace-nowrap shrink-0 text-xs font-medium tracking-wide transition-colors ${
                 viewMode === 'elevation'
-                  ? 'text-[#F4F1EA]'
-                  : 'text-[#8E9BA3] hover:text-[#F4F1EA]'
+                  ? 'text-[#18313D]'
+                  : 'text-[#8E9BA3] hover:text-[#18313D]'
               }`}
             >
               <Layers className="h-3.5 w-3.5" />
@@ -102,8 +102,8 @@ export default function TowerExplorer({
               onClick={() => setViewMode('floorplan')}
               className={`inline-flex items-center gap-2 whitespace-nowrap shrink-0 text-xs font-medium tracking-wide transition-colors ${
                 viewMode === 'floorplan'
-                  ? 'text-[#F4F1EA]'
-                  : 'text-[#8E9BA3] hover:text-[#F4F1EA]'
+                  ? 'text-[#18313D]'
+                  : 'text-[#8E9BA3] hover:text-[#18313D]'
               }`}
             >
               02 Floor Plan
@@ -124,7 +124,7 @@ export default function TowerExplorer({
         {viewMode === 'elevation' ? (
           <div className="grid items-stretch gap-8 lg:grid-cols-12">
             {/* Left Editorial Readout Panel */}
-            <div className="flex flex-col justify-between border border-white/10 bg-[#0B1216] p-7 lg:col-span-4 lg:p-8">
+            <div className="flex flex-col justify-between border border-white/10 bg-[#F7F9FA] p-7 lg:col-span-4 lg:p-8">
               <div>
                 <div className="flex items-center justify-between text-xs text-[#8E9BA3]">
                   <span className="font-mono tracking-wider text-[#7DD3FC]">
@@ -133,7 +133,7 @@ export default function TowerExplorer({
                   <span>{activeZone.floorRange}</span>
                 </div>
 
-                <h3 className="mt-4 font-serif text-3xl font-normal text-[#F4F1EA]">
+                <h3 className="mt-4 font-serif text-3xl font-normal text-[#18313D]">
                   {activeZone.title}
                 </h3>
                 <p className="mt-1 text-sm text-[#9BA7AF]">{activeZone.subtitle}</p>
@@ -145,7 +145,7 @@ export default function TowerExplorer({
                   {activeZone.metrics.map((metric) => (
                     <div key={metric.label}>
                       <dt className="text-[11px] text-[#8E9BA3]">{metric.label}</dt>
-                      <dd className="mt-1 text-sm font-medium text-[#F4F1EA]">
+                      <dd className="mt-1 text-sm font-medium text-[#18313D]">
                         {metric.value}
                       </dd>
                     </div>
@@ -166,7 +166,7 @@ export default function TowerExplorer({
                           onClick={() => handleEnterZone(zone)}
                           className={`flex items-center justify-between border-b border-white/8 py-2.5 text-left text-xs transition-colors ${
                             isHovered
-                              ? 'text-[#F4F1EA]'
+                              ? 'text-[#18313D]'
                               : 'text-[#8E9BA3] hover:text-[#D5DCE0]'
                           }`}
                         >
@@ -197,7 +197,7 @@ export default function TowerExplorer({
             </div>
 
             {/* Right Full-Bleed Architectural Elevation Plate with SVG Overlays */}
-            <div className="relative overflow-hidden border border-white/10 bg-[#0A0F12] lg:col-span-8">
+            <div className="relative overflow-hidden border border-white/10 bg-[#EAF2F5] lg:col-span-8">
               <div className="relative aspect-[16/9] w-full">
                 <img
                   src={ASSETS.towerElevation}
@@ -205,7 +205,7 @@ export default function TowerExplorer({
                   referrerPolicy="no-referrer"
                   className="h-full w-full object-cover"
                 />
-                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#070B0E]/45 via-transparent to-transparent" />
+                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#F4F7F8]/45 via-transparent to-transparent" />
 
                 <svg
                   viewBox="0 0 1000 562.5"
@@ -270,9 +270,9 @@ export default function TowerExplorer({
                   })}
                 </svg>
               </div>
-              <div className="flex flex-wrap items-center justify-between gap-2 border-t border-white/10 bg-[#0B1216] px-5 py-3 text-xs text-[#9BA7AF]">
+              <div className="flex flex-wrap items-center justify-between gap-2 border-t border-white/10 bg-[#F7F9FA] px-5 py-3 text-xs text-[#9BA7AF]">
                 <span>Hover or click any floor band to enter its structural floor plan.</span>
-                <span className="font-mono text-[11px] tabular-nums text-[#F4F1EA]/70">
+                <span className="font-mono text-[11px] tabular-nums text-[#18313D]/70">
                   {buildingMeta.standard}
                 </span>
               </div>
@@ -286,7 +286,7 @@ export default function TowerExplorer({
                 <button
                   type="button"
                   onClick={() => setViewMode('elevation')}
-                  className="inline-flex items-center gap-2 border border-white/20 px-3.5 py-2 text-xs font-medium text-[#F4F1EA] transition-colors hover:bg-white/10 whitespace-nowrap shrink-0"
+                  className="inline-flex items-center gap-2 border border-white/20 px-3.5 py-2 text-xs font-medium text-[#18313D] transition-colors hover:bg-white/10 whitespace-nowrap shrink-0"
                 >
                   <ArrowLeft className="h-3.5 w-3.5" />
                   Back to Elevation
@@ -295,7 +295,7 @@ export default function TowerExplorer({
                   <p className="font-mono text-[11px] tracking-wider text-[#7DD3FC]">
                     {selectedZone.levelCode} · STRUCTURAL PLATE
                   </p>
-                  <p className="font-serif text-xl text-[#F4F1EA]">
+                  <p className="font-serif text-xl text-[#18313D]">
                     {selectedZone.title}
                   </p>
                 </div>
@@ -307,7 +307,7 @@ export default function TowerExplorer({
 
             <div className="grid items-stretch gap-8 lg:grid-cols-12">
               {/* Interactive Top-Down CAD Plate */}
-              <div className="relative overflow-hidden border border-white/12 bg-[#0A0F12] lg:col-span-9">
+              <div className="relative overflow-hidden border border-white/12 bg-[#EAF2F5] lg:col-span-9">
                 <div className="relative aspect-[16/9] w-full">
                   <img
                     src={ASSETS.floorplanBackdrop}
@@ -390,12 +390,12 @@ export default function TowerExplorer({
               </div>
 
               {/* Right Bay Legend & Quick Launch */}
-              <div className="flex flex-col justify-between border border-white/10 bg-[#0B1216] p-6 lg:col-span-3">
+              <div className="flex flex-col justify-between border border-white/10 bg-[#F7F9FA] p-6 lg:col-span-3">
                 <div>
                   <span className="font-mono text-[11px] tracking-wider text-[#7DD3FC]">
                     {activeBay.code}
                   </span>
-                  <h3 className="mt-2 font-serif text-2xl font-normal text-[#F4F1EA]">
+                  <h3 className="mt-2 font-serif text-2xl font-normal text-[#18313D]">
                     {activeBay.title}
                   </h3>
                   <p className="mt-1 text-xs text-[#8E9BA3]">
@@ -434,7 +434,7 @@ export default function TowerExplorer({
                 <button
                   type="button"
                   onClick={() => setSelectedBayId(activeBay.id)}
-                  className="mt-6 w-full bg-[#F4F1EA] px-4 py-3 text-xs font-medium tracking-wide text-[#0A0F12] transition-colors hover:bg-white"
+                  className="mt-6 w-full bg-[#18313D] px-4 py-3 text-xs font-medium tracking-wide text-white transition-colors hover:bg-white"
                 >
                   Open Specification Sheet
                 </button>
@@ -447,7 +447,7 @@ export default function TowerExplorer({
       {/* Drafting Specification Sheet Modal (mirrors reference 1 BHK card over dark plate) */}
       {selectedBay && (
         <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-[#05080A]/82 p-4 backdrop-blur-sm sm:p-6"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-[#E1EBEF]/82 p-4 backdrop-blur-sm sm:p-6"
           role="dialog"
           aria-modal="true"
           aria-labelledby="bay-sheet-title"

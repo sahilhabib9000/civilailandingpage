@@ -116,14 +116,7 @@ export default function WorkflowsAndPlans({
                 key={wf.index}
                 type="button"
                 onClick={() => {
-                  if (wf.toolKey) {
-                    onChangeTool(wf.toolKey);
-                    document
-                      .getElementById('calculators')
-                      ?.scrollIntoView({ behavior: 'smooth' });
-                  } else {
-                    onInquireWorkflow(wf.title);
-                  }
+                  window.location.assign('https://civil-ai.pages.dev/premium-workspace.html');
                 }}
                 className="group flex flex-col justify-between border-b border-white/12 py-8 pr-6 text-left transition-colors hover:bg-white/[0.025] sm:odd:border-r lg:border-r lg:px-6 lg:[&:nth-child(4n)]:border-r-0 lg:[&:nth-child(4n+1)]:pl-0"
               >

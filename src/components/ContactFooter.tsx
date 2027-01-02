@@ -52,7 +52,7 @@ export default function ContactFooter({ prefillTopic }: ContactFooterProps) {
     <>
       <section
         id="contact"
-        className="no-print border-t border-white/10 bg-[#F4F7F8] py-20 lg:py-28"
+        className="no-print border-t border-white/10 bg-[#070B0E] py-20 lg:py-28"
       >
         <div className="mx-auto max-w-[1440px] px-6 lg:px-12">
           <div className="grid gap-14 lg:grid-cols-12">
@@ -60,7 +60,7 @@ export default function ContactFooter({ prefillTopic }: ContactFooterProps) {
               <p className="text-xs font-medium tracking-[0.22em] text-[#7DD3FC] uppercase">
                 Start a Project
               </p>
-              <h2 className="mt-3 font-serif text-[clamp(2.5rem,4.5vw,4rem)] leading-[1.02] font-normal text-[#18313D]">
+              <h2 className="mt-3 font-serif text-[clamp(2.5rem,4.5vw,4rem)] leading-[1.02] font-normal text-[#F4F1EA]">
                 What would you
                 <br />
                 <em className="italic text-[#D8E6EA]">like to build?</em>
@@ -75,7 +75,7 @@ export default function ContactFooter({ prefillTopic }: ContactFooterProps) {
                 <p className="text-xs text-[#8E9BA3]">Direct enquiries</p>
                 <a
                   href="mailto:sahilrockhabib@gmail.com"
-                  className="mt-1.5 inline-flex items-center gap-1.5 border-b border-white/25 pb-0.5 text-[#18313D] transition-colors hover:border-[#7DD3FC]"
+                  className="mt-1.5 inline-flex items-center gap-1.5 border-b border-white/25 pb-0.5 text-[#F4F1EA] transition-colors hover:border-[#7DD3FC]"
                 >
                   sahilrockhabib@gmail.com
                   <ArrowUpRight className="h-3.5 w-3.5 text-[#7DD3FC]" />
@@ -87,12 +87,12 @@ export default function ContactFooter({ prefillTopic }: ContactFooterProps) {
               {submitted ? (
                 <div className="border border-[#34D399]/35 bg-[#0C1816] p-8 sm:p-10">
                   <CheckCircle2 className="h-6 w-6 text-[#34D399]" />
-                  <h3 className="mt-4 font-serif text-3xl font-normal text-[#18313D]">
+                  <h3 className="mt-4 font-serif text-3xl font-normal text-[#F4F1EA]">
                     Enquiry recorded.
                   </h3>
                   <p className="mt-2 max-w-md text-sm leading-relaxed text-[#B9C8C3]">
                     Thank you, {name}. Your request regarding{' '}
-                    <span className="text-[#18313D]">{projectType}</span> has been
+                    <span className="text-[#F4F1EA]">{projectType}</span> has been
                     prepared. You can also send a direct note to{' '}
                     <a
                       href={`mailto:sahilrockhabib@gmail.com?subject=${encodeURIComponent(
@@ -114,7 +114,7 @@ export default function ContactFooter({ prefillTopic }: ContactFooterProps) {
                       setEmail('');
                       setMessage('');
                     }}
-                    className="mt-6 border border-white/25 px-5 py-2.5 text-xs font-medium text-[#18313D] transition-colors hover:bg-white hover:text-[#0A0F12]"
+                    className="mt-6 border border-white/25 px-5 py-2.5 text-xs font-medium text-[#F4F1EA] transition-colors hover:bg-white hover:text-[#0A0F12]"
                   >
                     Send another enquiry
                   </button>
@@ -139,7 +139,7 @@ export default function ContactFooter({ prefillTopic }: ContactFooterProps) {
                       onChange={(e) => setName(e.target.value)}
                       placeholder="Your full name"
                       required
-                      className="w-full border-b border-white/25 bg-transparent py-3 text-sm text-[#18313D] placeholder-[#66737B] outline-none transition-colors focus:border-[#7DD3FC]"
+                      className="w-full border-b border-white/25 bg-transparent py-3 text-sm text-[#F4F1EA] placeholder-[#66737B] outline-none transition-colors focus:border-[#7DD3FC]"
                     />
                   </div>
                   <div>
@@ -156,7 +156,7 @@ export default function ContactFooter({ prefillTopic }: ContactFooterProps) {
                       onChange={(e) => setEmail(e.target.value)}
                       placeholder="you@company.com"
                       required
-                      className="w-full border-b border-white/25 bg-transparent py-3 text-sm text-[#18313D] placeholder-[#66737B] outline-none transition-colors focus:border-[#7DD3FC]"
+                      className="w-full border-b border-white/25 bg-transparent py-3 text-sm text-[#F4F1EA] placeholder-[#66737B] outline-none transition-colors focus:border-[#7DD3FC]"
                     />
                   </div>
                   <div className="sm:col-span-2">
@@ -172,7 +172,7 @@ export default function ContactFooter({ prefillTopic }: ContactFooterProps) {
                       value={projectType}
                       onChange={(e) => setProjectType(e.target.value)}
                       placeholder="Residential, commercial, infrastructure..."
-                      className="w-full border-b border-white/25 bg-transparent py-3 text-sm text-[#18313D] placeholder-[#66737B] outline-none transition-colors focus:border-[#7DD3FC]"
+                      className="w-full border-b border-white/25 bg-transparent py-3 text-sm text-[#F4F1EA] placeholder-[#66737B] outline-none transition-colors focus:border-[#7DD3FC]"
                     />
                   </div>
                   <div className="sm:col-span-2">
@@ -189,7 +189,7 @@ export default function ContactFooter({ prefillTopic }: ContactFooterProps) {
                       onChange={(e) => setMessage(e.target.value)}
                       placeholder="Tell us about your drawings, estimates, or engineering support needs."
                       required
-                      className="w-full resize-y border-b border-white/25 bg-transparent py-3 text-sm text-[#18313D] placeholder-[#66737B] outline-none transition-colors focus:border-[#7DD3FC]"
+                      className="w-full resize-y border-b border-white/25 bg-transparent py-3 text-sm text-[#F4F1EA] placeholder-[#66737B] outline-none transition-colors focus:border-[#7DD3FC]"
                     />
                   </div>
 
@@ -218,10 +218,10 @@ export default function ContactFooter({ prefillTopic }: ContactFooterProps) {
         </div>
       </section>
 
-      <footer className="no-print border-t border-white/10 bg-[#E1EBEF] py-8">
+      <footer className="no-print border-t border-white/10 bg-[#05080A] py-8">
         <div className="mx-auto flex max-w-[1440px] flex-col gap-4 px-6 text-xs text-[#8E9BA3] sm:flex-row sm:items-center sm:justify-between lg:px-12">
           <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
-            <span className="font-serif text-base tracking-[0.14em] text-[#18313D]">
+            <span className="font-serif text-base tracking-[0.14em] text-[#F4F1EA]">
               CIVIL AI
             </span>
             <span aria-hidden="true">·</span>
@@ -236,7 +236,7 @@ export default function ContactFooter({ prefillTopic }: ContactFooterProps) {
               href="https://civil-ai.pages.dev"
               target="_blank"
               rel="noreferrer"
-              className="transition-colors hover:text-[#18313D]"
+              className="transition-colors hover:text-[#F4F1EA]"
             >
               civil-ai.pages.dev
             </a>

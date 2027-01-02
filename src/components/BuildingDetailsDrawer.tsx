@@ -108,12 +108,12 @@ export default function BuildingDetailsDrawer({
   };
 
   const inputClass =
-    'w-full border border-white/15 bg-[#0F161A] px-3 py-2 text-sm text-[#F4F1EA] outline-none transition-colors focus:border-[#38BDF8]';
+    'w-full border border-white/15 bg-[#F4F7F8] px-3 py-2 text-sm text-[#18313D] outline-none transition-colors focus:border-[#38BDF8]';
   const labelClass = 'mb-1 block text-[11px] font-medium text-[#9BA7AF]';
 
   return (
     <div
-      className="no-print fixed inset-0 z-50 flex justify-end bg-[#05080A]/75 backdrop-blur-sm"
+      className="no-print fixed inset-0 z-50 flex justify-end bg-[#E1EBEF]/75 backdrop-blur-sm"
       role="dialog"
       aria-modal="true"
       aria-labelledby="building-editor-title"
@@ -121,7 +121,7 @@ export default function BuildingDetailsDrawer({
         if (e.target === e.currentTarget) onClose();
       }}
     >
-      <div className="animate-sheet-reveal flex h-full w-full max-w-xl flex-col border-l border-white/12 bg-[#090E11] text-[#F4F1EA] shadow-2xl">
+      <div className="animate-sheet-reveal flex h-full w-full max-w-xl flex-col border-l border-white/12 bg-[#EAF2F5] text-[#18313D] shadow-2xl">
         {/* Header */}
         <div className="flex items-start justify-between gap-4 border-b border-white/12 px-6 py-5">
           <div>
@@ -130,7 +130,7 @@ export default function BuildingDetailsDrawer({
             </p>
             <h2
               id="building-editor-title"
-              className="mt-1 font-serif text-2xl font-normal text-[#F4F1EA]"
+              className="mt-1 font-serif text-2xl font-normal text-[#18313D]"
             >
               Edit Building Details
             </h2>
@@ -139,7 +139,7 @@ export default function BuildingDetailsDrawer({
             type="button"
             aria-label="Close building details editor"
             onClick={onClose}
-            className="flex h-9 w-9 shrink-0 items-center justify-center border border-white/15 text-[#F4F1EA] transition-colors hover:bg-white/10"
+            className="flex h-9 w-9 shrink-0 items-center justify-center border border-white/15 text-[#18313D] transition-colors hover:bg-white/10"
           >
             <X className="h-4 w-4" />
           </button>
@@ -160,8 +160,8 @@ export default function BuildingDetailsDrawer({
               onClick={() => setTab(item.id)}
               className={`border-b-2 px-3 py-3 text-xs font-medium transition-colors whitespace-nowrap shrink-0 ${
                 tab === item.id
-                  ? 'border-[#7DD3FC] text-[#F4F1EA]'
-                  : 'border-transparent text-[#8E9BA3] hover:text-[#F4F1EA]'
+                  ? 'border-[#7DD3FC] text-[#18313D]'
+                  : 'border-transparent text-[#8E9BA3] hover:text-[#18313D]'
               }`}
             >
               {item.label}
@@ -237,9 +237,9 @@ export default function BuildingDetailsDrawer({
               {towerZones.map((zone, idx) => (
                 <div
                   key={zone.id}
-                  className="space-y-3 border border-white/12 bg-[#0C1317] p-4"
+                  className="space-y-3 border border-white/12 bg-[#F4F7F8] p-4"
                 >
-                  <div className="flex items-center gap-2 text-xs font-medium text-[#F4F1EA]">
+                  <div className="flex items-center gap-2 text-xs font-medium text-[#18313D]">
                     <span
                       className="inline-block h-2.5 w-2.5 shrink-0"
                       style={{ backgroundColor: zone.color }}
@@ -326,7 +326,7 @@ export default function BuildingDetailsDrawer({
                           onChange={(e) =>
                             updateZoneMetric(idx, mIdx, 'value', e.target.value)
                           }
-                          className="w-full bg-transparent text-xs font-medium text-[#F4F1EA] outline-none"
+                          className="w-full bg-transparent text-xs font-medium text-[#18313D] outline-none"
                         />
                       </div>
                     ))}
@@ -341,9 +341,9 @@ export default function BuildingDetailsDrawer({
               {floorplanBays.map((bay, idx) => (
                 <div
                   key={bay.id}
-                  className="space-y-3 border border-white/12 bg-[#0C1317] p-4"
+                  className="space-y-3 border border-white/12 bg-[#F4F7F8] p-4"
                 >
-                  <div className="flex items-center gap-2 text-xs font-medium text-[#F4F1EA]">
+                  <div className="flex items-center gap-2 text-xs font-medium text-[#18313D]">
                     <span
                       className="inline-block h-2.5 w-2.5 shrink-0"
                       style={{ backgroundColor: bay.color }}
@@ -428,7 +428,7 @@ export default function BuildingDetailsDrawer({
                           onChange={(e) =>
                             updateBaySpec(idx, sIdx, 'value', e.target.value)
                           }
-                          className="w-full bg-transparent text-xs font-medium text-[#F4F1EA] outline-none"
+                          className="w-full bg-transparent text-xs font-medium text-[#18313D] outline-none"
                         />
                       </div>
                     ))}
@@ -440,7 +440,7 @@ export default function BuildingDetailsDrawer({
         </div>
 
         {/* Footer Actions */}
-        <div className="flex items-center justify-between gap-4 border-t border-white/12 bg-[#070B0E] px-6 py-4">
+        <div className="flex items-center justify-between gap-4 border-t border-white/12 bg-[#F4F7F8] px-6 py-4">
           <button
             type="button"
             onClick={onResetAll}

@@ -9,7 +9,7 @@ interface CalculatorProps {
 const inputClass = (theme: 'paper' | 'dark') =>
   theme === 'paper'
     ? 'w-full border border-[#CFCBC0] bg-white px-3 py-2.5 text-sm text-[#181A18] outline-none transition-colors focus:border-[#0E5A78]'
-    : 'w-full border border-white/15 bg-[#0F161A] px-3 py-2.5 text-sm text-[#F4F1EA] outline-none transition-colors focus:border-[#38BDF8]';
+    : 'w-full border border-white/15 bg-[#F4F7F8] px-3 py-2.5 text-sm text-[#18313D] outline-none transition-colors focus:border-[#38BDF8]';
 
 const labelClass = (theme: 'paper' | 'dark') =>
   theme === 'paper'
@@ -19,7 +19,7 @@ const labelClass = (theme: 'paper' | 'dark') =>
 const metricBoxClass = (theme: 'paper' | 'dark') =>
   theme === 'paper'
     ? 'border border-[#D8D4CA] bg-white/80 p-4'
-    : 'border border-white/10 bg-[#10181D] p-4';
+    : 'border border-white/10 bg-[#F4F7F8] p-4';
 
 const noteClass = (theme: 'paper' | 'dark') =>
   theme === 'paper'
@@ -74,7 +74,7 @@ export function ConcreteCalculator({ theme = 'paper' }: CalculatorProps) {
     };
   }, [unit, length, width, height, ratioKey, dryFactor]);
 
-  const titleTone = theme === 'paper' ? 'text-[#181A18]' : 'text-[#F4F1EA]';
+  const titleTone = theme === 'paper' ? 'text-[#181A18]' : 'text-[#18313D]';
   const subTone = theme === 'paper' ? 'text-[#5A5E5B]' : 'text-[#9BA7AF]';
 
   return (
@@ -256,7 +256,7 @@ export function SteelCalculator({ theme = 'paper' }: CalculatorProps) {
     return { perMeterKg, perBarKg, totalKg, totalTonnes, totalLengthM };
   }, [diameter, barLength, unit, barCount]);
 
-  const titleTone = theme === 'paper' ? 'text-[#181A18]' : 'text-[#F4F1EA]';
+  const titleTone = theme === 'paper' ? 'text-[#181A18]' : 'text-[#18313D]';
   const subTone = theme === 'paper' ? 'text-[#5A5E5B]' : 'text-[#9BA7AF]';
 
   return (
@@ -434,7 +434,7 @@ export function BrickCalculator({ theme = 'paper' }: CalculatorProps) {
     };
   }, [unit, wallL, wallH, wallT, doorCount, doorW, doorH, winCount, winW, winH, jointMm, wastagePct]);
 
-  const titleTone = theme === 'paper' ? 'text-[#181A18]' : 'text-[#F4F1EA]';
+  const titleTone = theme === 'paper' ? 'text-[#181A18]' : 'text-[#18313D]';
   const subTone = theme === 'paper' ? 'text-[#5A5E5B]' : 'text-[#9BA7AF]';
 
   return (
@@ -602,7 +602,7 @@ export function BoqGenerator({ theme = 'paper' }: CalculatorProps) {
   const fmtInr = (value: number) =>
     `₹${value.toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
 
-  const titleTone = theme === 'paper' ? 'text-[#181A18]' : 'text-[#F4F1EA]';
+  const titleTone = theme === 'paper' ? 'text-[#181A18]' : 'text-[#18313D]';
   const subTone = theme === 'paper' ? 'text-[#5A5E5B]' : 'text-[#9BA7AF]';
   const borderTone = theme === 'paper' ? 'border-[#D8D4CA]' : 'border-white/12';
 
@@ -649,7 +649,7 @@ export function BoqGenerator({ theme = 'paper' }: CalculatorProps) {
       <div className={`overflow-x-auto border ${borderTone}`}>
         <table className="w-full min-w-[680px] border-collapse text-left text-sm">
           <thead>
-            <tr className={`border-b ${borderTone} ${theme === 'paper' ? 'bg-[#EFECE4]' : 'bg-[#10181D]'}`}>
+            <tr className={`border-b ${borderTone} ${theme === 'paper' ? 'bg-[#EFECE4]' : 'bg-[#F4F7F8]'}`}>
               <th className={`px-3 py-2.5 text-xs font-medium ${subTone}`}>Work Description</th>
               <th className={`w-24 px-3 py-2.5 text-xs font-medium ${subTone}`}>Qty</th>
               <th className={`w-24 px-3 py-2.5 text-xs font-medium ${subTone}`}>Unit</th>
@@ -743,7 +743,7 @@ export function BoqGenerator({ theme = 'paper' }: CalculatorProps) {
             className={`no-print inline-flex items-center gap-2 border px-4 py-2.5 text-xs font-medium transition-colors whitespace-nowrap shrink-0 ${
               theme === 'paper'
                 ? 'border-[#B9B4A8] bg-white text-[#181A18] hover:border-[#181A18]'
-                : 'border-white/20 bg-transparent text-[#F4F1EA] hover:border-[#F4F1EA]'
+                : 'border-white/20 bg-transparent text-[#18313D] hover:border-[#F4F1EA]'
             }`}
           >
             <Plus className="h-3.5 w-3.5" />
@@ -766,7 +766,7 @@ export function BoqGenerator({ theme = 'paper' }: CalculatorProps) {
           </div>
         </div>
 
-        <div className={`min-w-[260px] space-y-1.5 border ${borderTone} p-4 ${theme === 'paper' ? 'bg-white/90' : 'bg-[#10181D]'}`}>
+        <div className={`min-w-[260px] space-y-1.5 border ${borderTone} p-4 ${theme === 'paper' ? 'bg-white/90' : 'bg-[#F4F7F8]'}`}>
           <div className={`flex justify-between text-xs ${subTone}`}>
             <span>Subtotal</span>
             <span className="font-mono tabular-nums">{fmtInr(totals.subtotal)}</span>

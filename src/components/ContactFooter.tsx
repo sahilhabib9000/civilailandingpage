@@ -74,10 +74,10 @@ export default function ContactFooter({ prefillTopic }: ContactFooterProps) {
               <div className="mt-10 border-t border-white/12 pt-6 text-sm text-[#CBD4DA]">
                 <p className="text-xs text-[#8E9BA3]">Direct enquiries</p>
                 <a
-                  href="mailto:hello@civil-ai.pages.dev"
+                  href="mailto:sahilrockhabib@gmail.com"
                   className="mt-1.5 inline-flex items-center gap-1.5 border-b border-white/25 pb-0.5 text-[#18313D] transition-colors hover:border-[#7DD3FC]"
                 >
-                  hello@civil-ai.pages.dev
+                  sahilrockhabib@gmail.com
                   <ArrowUpRight className="h-3.5 w-3.5 text-[#7DD3FC]" />
                 </a>
               </div>
@@ -95,14 +95,14 @@ export default function ContactFooter({ prefillTopic }: ContactFooterProps) {
                     <span className="text-[#18313D]">{projectType}</span> has been
                     prepared. You can also send a direct note to{' '}
                     <a
-                      href={`mailto:hello@civil-ai.pages.dev?subject=${encodeURIComponent(
+                      href={`mailto:sahilrockhabib@gmail.com?subject=${encodeURIComponent(
                         `CIVIL AI Enquiry — ${projectType}`
                       )}&body=${encodeURIComponent(
                         `Name: ${name}\nEmail: ${email}\nProject: ${projectType}\n\n${message}`
                       )}`}
                       className="underline decoration-[#34D399]/60 underline-offset-4 hover:text-white"
                     >
-                      hello@civil-ai.pages.dev
+                      sahilrockhabib@gmail.com
                     </a>
                     .
                   </p>

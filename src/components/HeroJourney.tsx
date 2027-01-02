@@ -10,28 +10,6 @@ interface HeroJourneyProps {
 const LOGIN_URL = 'https://civil-ai.pages.dev/account.html';
 const APP_URL = 'https://civil-ai.pages.dev/app.html';
 
-type Hotspot = {
-  label: string;
-  href: string;
-  left: string;
-  top: string;
-  width: string;
-  height: string;
-};
-
-const firstHotspots: Hotspot[] = [
-  { label: 'Concrete calculator', href: '#calculators', left: '2.5%', top: '88%', width: '18%', height: '10%' },
-];
-
-const secondHotspots: Hotspot[] = [
-  { label: 'Concrete calculator', href: '#calculators', left: '2.5%', top: '88%', width: '18%', height: '10%' },
-  { label: 'Concrete calculator', href: '#calculators', left: '2.5%', top: '88%', width: '18%', height: '10%' },
-  { label: 'Steel calculator', href: '#calculators', left: '21.5%', top: '88%', width: '18%', height: '10%' },
-  { label: 'Brick calculator', href: '#calculators', left: '40.5%', top: '88%', width: '18%', height: '10%' },
-  { label: 'AI Engineering Assistant', href: APP_URL, left: '59.5%', top: '88%', width: '18%', height: '10%' },
-  { label: 'BOQ Generator', href: '#plans', left: '78.5%', top: '88%', width: '19%', height: '10%' },
-];
-
 export default function HeroJourney({ onExploreTower }: HeroJourneyProps) {
   const containerRef = useRef<HTMLElement | null>(null);
   const [progress, setProgress] = useState(0);
@@ -72,22 +50,7 @@ export default function HeroJourney({ onExploreTower }: HeroJourneyProps) {
     });
   };
 
-  const renderHotspots = (items: Hotspot[]) =>
-    items.map((item) => (
-      <a
-        key={item.label}
-        href={item.href}
-        aria-label={item.label}
-        title={item.label}
-        className="absolute z-20 block rounded-md bg-transparent outline-none transition-colors hover:bg-sky-400/10 focus-visible:bg-sky-400/15 focus-visible:ring-2 focus-visible:ring-sky-500"
-        style={{
-          left: item.left,
-          top: item.top,
-          width: item.width,
-          height: item.height,
-        }}
-      />
-    ));
+
 
   return (
     <section
@@ -111,13 +74,6 @@ export default function HeroJourney({ onExploreTower }: HeroJourneyProps) {
             className="absolute inset-0 h-full w-full object-fill will-change-transform" style={{ opacity: secondOpacity, transform: `scale(${1.035 - progress * 0.035})` }}
             draggable={false}
           />
-
-          <div className={`absolute inset-0 ${activeSlide === 0 ? '' : 'pointer-events-none'}`}>
-            {renderHotspots(firstHotspots)}
-          </div>
-          <div className={`absolute inset-0 ${activeSlide === 1 ? '' : 'pointer-events-none'}`}>
-            {renderHotspots(secondHotspots)}
-          </div>
 
           <button
             type="button"

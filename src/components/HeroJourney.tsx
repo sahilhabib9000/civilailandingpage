@@ -20,29 +20,11 @@ type Hotspot = {
 };
 
 const firstHotspots: Hotspot[] = [
-  { label: 'CIVIL AI home', href: '#overview', left: '2.5%', top: '1%', width: '18%', height: '9%' },
-  { label: 'Home', href: '#overview', left: '28.5%', top: '1%', width: '7%', height: '9%' },
-  { label: 'Tools', href: '#calculators', left: '36.5%', top: '1%', width: '7%', height: '9%' },
-  { label: 'Premium', href: '#plans', left: '44.5%', top: '1%', width: '9%', height: '9%' },
-  { label: 'About', href: '#live-building', left: '54.5%', top: '1%', width: '7%', height: '9%' },
-  { label: 'Contact', href: '#contact', left: '61.5%', top: '1%', width: '8%', height: '9%' },
-  { label: 'Login', href: LOGIN_URL, left: '89.5%', top: '1%', width: '9.5%', height: '9%' },
-  { label: 'Explore our tools', href: '#calculators', left: '2.5%', top: '67%', width: '18%', height: '9%' },
-  { label: 'Watch demo', href: '#live-building', left: '21%', top: '67%', width: '14%', height: '9%' },
+  { label: 'Concrete calculator', href: '#calculators', left: '2.5%', top: '88%', width: '18%', height: '10%' },
 ];
 
 const secondHotspots: Hotspot[] = [
-  { label: 'CIVIL AI home', href: '#overview', left: '2.5%', top: '1%', width: '18%', height: '10%' },
-  { label: 'Home', href: '#overview', left: '27%', top: '1%', width: '7%', height: '9%' },
-  { label: 'Tools', href: '#calculators', left: '35.5%', top: '1%', width: '7%', height: '9%' },
-  { label: 'Premium', href: '#plans', left: '43%', top: '1%', width: '8%', height: '9%' },
-  { label: 'About', href: '#live-building', left: '51.5%', top: '1%', width: '6%', height: '9%' },
-  { label: 'Support', href: '#contact', left: '57.5%', top: '1%', width: '7%', height: '9%' },
-  { label: 'Contact', href: '#contact', left: '65%', top: '1%', width: '7%', height: '9%' },
-  { label: 'Login', href: LOGIN_URL, left: '77%', top: '1%', width: '8%', height: '9%' },
-  { label: 'Get started free', href: APP_URL, left: '86%', top: '1%', width: '12%', height: '9%' },
-  { label: 'Explore free tools', href: '#calculators', left: '2.5%', top: '61%', width: '18%', height: '10%' },
-  { label: 'Watch demo', href: '#live-building', left: '21%', top: '61%', width: '15%', height: '10%' },
+  { label: 'Concrete calculator', href: '#calculators', left: '2.5%', top: '88%', width: '18%', height: '10%' },
   { label: 'Concrete calculator', href: '#calculators', left: '2.5%', top: '88%', width: '18%', height: '10%' },
   { label: 'Steel calculator', href: '#calculators', left: '21.5%', top: '88%', width: '18%', height: '10%' },
   { label: 'Brick calculator', href: '#calculators', left: '40.5%', top: '88%', width: '18%', height: '10%' },
@@ -54,6 +36,8 @@ export default function HeroJourney({ onExploreTower }: HeroJourneyProps) {
   const containerRef = useRef<HTMLElement | null>(null);
   const [progress, setProgress] = useState(0);
   const activeSlide = progress < 0.5 ? 0 : 1;
+  const firstOpacity = Math.max(0, Math.min(1, 1 - Math.max(0, (progress - 0.28) / 0.44)));
+  const secondOpacity = Math.max(0, Math.min(1, (progress - 0.28) / 0.44));
 
   useEffect(() => {
     let rafId = 0;
@@ -109,22 +93,22 @@ export default function HeroJourney({ onExploreTower }: HeroJourneyProps) {
     <section
       id="overview"
       ref={containerRef}
-      className="no-print relative h-[200vh] w-full bg-[#101820]"
+      className="no-print relative h-[280vh] w-full bg-[#e8f3f8]"
       aria-label="CIVIL AI landing page introduction"
     >
-      <div className="sticky top-0 flex h-screen w-full items-center justify-center overflow-hidden bg-[#101820]">
-        <div className="relative h-full w-full overflow-hidden bg-[#101820]">
+      <div className="sticky top-0 flex h-screen w-full items-center justify-center overflow-hidden bg-[#e8f3f8]">
+        <div className="relative h-full w-full overflow-hidden bg-[#e8f3f8]">
           {/* Stretch each original hero image to the full viewport: no blur, no side gaps, no cropping. */}
           <img
             src={sunsetHero}
             alt="CIVIL AI landing page: Build Smarter. Build Better. Modern construction site at sunset."
-            className={`absolute inset-0 h-full w-full object-fill transition-opacity duration-500 ${activeSlide === 0 ? 'opacity-100' : 'pointer-events-none opacity-0'}`}
+            className="absolute inset-0 h-full w-full object-fill will-change-transform" style={{ opacity: firstOpacity, transform: `scale(${1 + progress * 0.035})` }}
             draggable={false}
           />
           <img
             src={aiHero}
             alt="CIVIL AI landing page: Plan. Design. Build. Smarter with AI, with free engineering calculators."
-            className={`absolute inset-0 h-full w-full object-fill transition-opacity duration-500 ${activeSlide === 1 ? 'opacity-100' : 'pointer-events-none opacity-0'}`}
+            className="absolute inset-0 h-full w-full object-fill will-change-transform" style={{ opacity: secondOpacity, transform: `scale(${1.035 - progress * 0.035})` }}
             draggable={false}
           />
 

@@ -31,7 +31,7 @@ export default function WorkflowsAndPlans({
       {/* Open-Access Engineering Calculators Deck */}
       <section
         id="calculators"
-        className="blueprint-grid border-t border-white/10 bg-[#0A0F12] py-20 lg:py-28"
+        className="blueprint-grid border-t border-white/10 bg-[#EAF2F5] py-20 lg:py-28"
       >
         <div className="mx-auto max-w-[1440px] px-6 lg:px-12">
           <div className="no-print mb-10 flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
@@ -39,7 +39,7 @@ export default function WorkflowsAndPlans({
               <p className="text-xs font-medium tracking-[0.22em] text-[#7DD3FC] uppercase">
                 Open Access · Ready Now
               </p>
-              <h2 className="mt-3 font-serif text-[clamp(2.25rem,4.2vw,3.5rem)] leading-[1.04] font-normal text-[#F4F1EA]">
+              <h2 className="mt-3 font-serif text-[clamp(2.25rem,4.2vw,3.5rem)] leading-[1.04] font-normal text-[#18313D]">
                 Everyday engineering <em className="italic text-[#D8E6EA]">calculators.</em>
               </h2>
             </div>
@@ -66,8 +66,8 @@ export default function WorkflowsAndPlans({
                   onClick={() => onChangeTool(tab.key)}
                   className={`flex items-center gap-2 border-b-2 px-5 py-3 text-xs font-medium tracking-wide transition-colors whitespace-nowrap shrink-0 ${
                     isActive
-                      ? 'border-[#7DD3FC] text-[#F4F1EA]'
-                      : 'border-transparent text-[#8E9BA3] hover:text-[#F4F1EA]'
+                      ? 'border-[#7DD3FC] text-[#18313D]'
+                      : 'border-transparent text-[#8E9BA3] hover:text-[#18313D]'
                   }`}
                 >
                   <span className="font-mono text-[11px] opacity-70 tabular-nums">
@@ -89,7 +89,7 @@ export default function WorkflowsAndPlans({
       {/* 8 Premium Workflows */}
       <section
         id="workflows"
-        className="no-print border-t border-white/10 bg-[#070B0E] py-20 lg:py-28"
+        className="no-print border-t border-white/10 bg-[#F4F7F8] py-20 lg:py-28"
       >
         <div className="mx-auto max-w-[1440px] px-6 lg:px-12">
           <div className="mb-14 grid gap-6 lg:grid-cols-12 lg:items-end">
@@ -97,7 +97,7 @@ export default function WorkflowsAndPlans({
               <p className="text-xs font-medium tracking-[0.22em] text-[#7DD3FC] uppercase">
                 Professional Workflows
               </p>
-              <h2 className="mt-3 font-serif text-[clamp(2.25rem,4.2vw,3.5rem)] leading-[1.04] font-normal text-[#F4F1EA]">
+              <h2 className="mt-3 font-serif text-[clamp(2.25rem,4.2vw,3.5rem)] leading-[1.04] font-normal text-[#18313D]">
                 From drawing to delivery.
                 <br />
                 <em className="italic text-[#D8E6EA]">One engineering workspace.</em>
@@ -136,7 +136,7 @@ export default function WorkflowsAndPlans({
                       {wf.status ? wf.status : wf.category}
                     </span>
                   </div>
-                  <h3 className="mt-6 font-serif text-2xl font-normal text-[#F4F1EA] transition-colors group-hover:text-white">
+                  <h3 className="mt-6 font-serif text-2xl font-normal text-[#18313D] transition-colors group-hover:text-white">
                     {wf.title}
                   </h3>
                   <p className="mt-3 text-sm leading-relaxed text-[#9BA7AF]">
@@ -157,7 +157,7 @@ export default function WorkflowsAndPlans({
       {/* Plans (Exact INR Pricing from civil-ai.pages.dev) */}
       <section
         id="plans"
-        className="no-print border-t border-white/10 bg-[#0A0F12] py-20 lg:py-28"
+        className="no-print border-t border-white/10 bg-[#EAF2F5] py-20 lg:py-28"
       >
         <div className="mx-auto max-w-[1440px] px-6 lg:px-12">
           <div className="mb-14 flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
@@ -165,7 +165,7 @@ export default function WorkflowsAndPlans({
               <p className="text-xs font-medium tracking-[0.22em] text-[#7DD3FC] uppercase">
                 Premium Access
               </p>
-              <h2 className="mt-3 font-serif text-[clamp(2.25rem,4.2vw,3.5rem)] leading-[1.04] font-normal text-[#F4F1EA]">
+              <h2 className="mt-3 font-serif text-[clamp(2.25rem,4.2vw,3.5rem)] leading-[1.04] font-normal text-[#18313D]">
                 Choose your engineering <em className="italic text-[#D8E6EA]">capacity.</em>
               </h2>
             </div>
@@ -181,8 +181,8 @@ export default function WorkflowsAndPlans({
                 key={plan.id}
                 className={`flex flex-col justify-between border p-8 transition-colors ${
                   plan.featured
-                    ? 'border-[#7DD3FC]/60 bg-[#0F1A20]'
-                    : 'border-white/12 bg-[#0C1317]'
+                    ? 'border-[#7DD3FC]/60 bg-[#EAF2F5]'
+                    : 'border-white/12 bg-[#F4F7F8]'
                 }`}
               >
                 <div>
@@ -192,11 +192,11 @@ export default function WorkflowsAndPlans({
                     </span>
                     <span>{plan.audience}</span>
                   </div>
-                  <h3 className="mt-6 font-serif text-3xl font-normal text-[#F4F1EA]">
+                  <h3 className="mt-6 font-serif text-3xl font-normal text-[#18313D]">
                     {plan.name}
                   </h3>
                   <div className="mt-4 flex items-baseline gap-2">
-                    <span className="font-serif text-5xl font-normal text-[#F4F1EA] tabular-nums">
+                    <span className="font-serif text-5xl font-normal text-[#18313D] tabular-nums">
                       {plan.price}
                     </span>
                     <span className="text-xs text-[#9BA7AF]">{plan.period}</span>
@@ -221,7 +221,7 @@ export default function WorkflowsAndPlans({
                   className={`mt-8 inline-flex w-full items-center justify-center gap-2 px-5 py-3 text-xs font-medium tracking-wide transition-colors ${
                     plan.featured
                       ? 'bg-[#F4F1EA] text-[#0A0F12] hover:bg-white'
-                      : 'border border-white/25 text-[#F4F1EA] hover:bg-[#F4F1EA] hover:text-[#0A0F12]'
+                      : 'border border-white/25 text-[#18313D] hover:bg-[#18313D] hover:text-[#FFFFFF]'
                   }`}
                 >
                   {plan.ctaLabel}

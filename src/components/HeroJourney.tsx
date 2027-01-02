@@ -1,6 +1,4 @@
 import { ArrowDownRight } from 'lucide-react';
-import sunsetHero from '../assets/images/Build Smarter at Sunset-1.png';
-import aiHero from '../assets/images/Build Smarter with AI-2.png';
 import { useEffect, useRef, useState } from 'react';
 import { ASSETS, PROCESS_STEPS } from '../data/civilData';
 
@@ -73,9 +71,9 @@ export default function HeroJourney({ onExploreTower }: HeroJourneyProps) {
     <section
       id="overview"
       ref={containerRef}
-      className="no-print relative h-[280vh] w-full bg-[#26352F]"
+      className="no-print relative h-[280vh] w-full bg-[#0A0F12]"
     >
-      <div className="sticky top-0 h-screen w-full overflow-hidden bg-[#26352F]">
+      <div className="sticky top-0 h-screen w-full overflow-hidden bg-[#0A0F12]">
         {/* Layer 1: Morning Cloudscape & Skyline */}
         <div
           className="absolute inset-0 will-change-transform"
@@ -85,13 +83,13 @@ export default function HeroJourney({ onExploreTower }: HeroJourneyProps) {
           }}
         >
           <img
-            src={sunsetHero}
+            src={ASSETS.heroClouds}
             alt="Modern cantilevered concrete and glass skyline emerging above morning clouds"
             referrerPolicy="no-referrer"
             className="h-full w-full object-cover object-center"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#26352F]/72 via-[#26352F]/38 to-[#26352F]/10" />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#26352F]/70 via-transparent to-[#26352F]/30" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#0A0F12]/72 via-[#0A0F12]/38 to-[#0A0F12]/10" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#0A0F12]/70 via-transparent to-[#0A0F12]/30" />
         </div>
 
         {/* Layer 2: Circular Master-Planned Urban Infrastructure */}
@@ -103,13 +101,13 @@ export default function HeroJourney({ onExploreTower }: HeroJourneyProps) {
           }}
         >
           <img
-            src={aiHero}
-            alt="Active steel-frame building construction site with workers and a tower crane"
+            src={ASSETS.aerialMasterplan}
+            alt="High-altitude aerial view of a circular master-planned urban infrastructure district"
             referrerPolicy="no-referrer"
             className="h-full w-full object-cover object-center"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#26352F]/78 via-[#26352F]/42 to-[#26352F]/16" />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#26352F]/78 via-transparent to-[#26352F]/28" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#0A0F12]/78 via-[#0A0F12]/42 to-[#0A0F12]/16" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#0A0F12]/78 via-transparent to-[#0A0F12]/28" />
         </div>
 
         {/* Layer 3: Dusk Architectural Tower Elevation */}
@@ -126,8 +124,8 @@ export default function HeroJourney({ onExploreTower }: HeroJourneyProps) {
             referrerPolicy="no-referrer"
             className="h-full w-full object-cover object-center"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#26352F]/80 via-[#26352F]/32 to-[#26352F]/16" />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#26352F]/88 via-transparent to-[#26352F]/25" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#0A0F12]/80 via-[#0A0F12]/32 to-[#0A0F12]/16" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#0A0F12]/88 via-transparent to-[#0A0F12]/25" />
         </div>
 
         {/* Stage Editorial Copy Overlay */}
@@ -148,7 +146,7 @@ export default function HeroJourney({ onExploreTower }: HeroJourneyProps) {
                 <h1 className="font-serif text-[clamp(3rem,6.5vw,5.75rem)] leading-[0.98] font-normal tracking-[-0.02em] text-[#F4F1EA]">
                   Engineering,
                   <br />
-                  <em className="italic text-[#E6E8DC]">reimagined.</em>
+                  <em className="italic text-[#E2ECEF]">reimagined.</em>
                 </h1>
                 <p className="mt-6 max-w-md text-base leading-relaxed text-[#F4F1EA]/85">
                   Bring structural calculations, quantity takeoffs, BOQ schedules, and
@@ -158,7 +156,7 @@ export default function HeroJourney({ onExploreTower }: HeroJourneyProps) {
                   <button
                     type="button"
                     onClick={onExploreTower}
-                    className="inline-flex items-center gap-2.5 bg-[#F4F1EA] px-6 py-3 text-xs font-medium tracking-wide text-[#26352F] transition-colors duration-200 hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#A3B18A]"
+                    className="inline-flex items-center gap-2.5 bg-[#F4F1EA] px-6 py-3 text-xs font-medium tracking-wide text-[#0A0F12] transition-colors duration-200 hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#38BDF8]"
                   >
                     Launch Live 3D Build
                     <ArrowDownRight className="h-4 w-4" />
@@ -180,13 +178,13 @@ export default function HeroJourney({ onExploreTower }: HeroJourneyProps) {
                     : 'pointer-events-none absolute inset-x-0 top-0 translate-y-4 opacity-0'
                 }`}
               >
-                <p className="mb-4 text-xs font-medium tracking-[0.22em] text-[#A3B18A] uppercase">
+                <p className="mb-4 text-xs font-medium tracking-[0.22em] text-[#7DD3FC] uppercase">
                   One Connected Infrastructure Workflow
                 </p>
                 <h2 className="font-serif text-[clamp(2.5rem,5.2vw,4.5rem)] leading-[1.02] font-normal text-[#F4F1EA]">
                   From first drawing
                   <br />
-                  to <em className="italic text-[#E6E8DC]">built reality.</em>
+                  to <em className="italic text-[#E2ECEF]">built reality.</em>
                 </h2>
                 <p className="mt-5 max-w-md text-base leading-relaxed text-[#F4F1EA]/85">
                   Designed for civil engineers, estimators, and growing construction
@@ -195,7 +193,7 @@ export default function HeroJourney({ onExploreTower }: HeroJourneyProps) {
                 <div className="mt-8 grid grid-cols-2 gap-x-8 gap-y-4 border-t border-white/20 pt-6 sm:grid-cols-4">
                   {PROCESS_STEPS.map((step) => (
                     <div key={step.index}>
-                      <span className="font-mono text-[11px] text-[#A3B18A] tabular-nums">
+                      <span className="font-mono text-[11px] text-[#7DD3FC] tabular-nums">
                         {step.index}
                       </span>
                       <p className="mt-1 font-serif text-lg text-[#F4F1EA]">
@@ -214,13 +212,13 @@ export default function HeroJourney({ onExploreTower }: HeroJourneyProps) {
                     : 'pointer-events-none absolute inset-x-0 top-0 translate-y-4 opacity-0'
                 }`}
               >
-                <p className="mb-4 text-xs font-medium tracking-[0.22em] text-[#A3B18A] uppercase">
+                <p className="mb-4 text-xs font-medium tracking-[0.22em] text-[#7DD3FC] uppercase">
                   Why CIVIL AI?
                 </p>
                 <h2 className="font-serif text-[clamp(2.5rem,5.2vw,4.5rem)] leading-[1.02] font-normal text-[#F4F1EA]">
                   Every floor.
                   <br />
-                  Every <em className="italic text-[#E6E8DC]">quantity.</em>
+                  Every <em className="italic text-[#E2ECEF]">quantity.</em>
                 </h2>
                 <p className="mt-5 max-w-md text-base leading-relaxed text-[#F4F1EA]/85">
                   Step into the interactive building elevation below to inspect each
@@ -230,7 +228,7 @@ export default function HeroJourney({ onExploreTower }: HeroJourneyProps) {
                 <button
                   type="button"
                   onClick={onExploreTower}
-                  className="mt-8 inline-flex items-center gap-2.5 bg-[#F4F1EA] px-6 py-3 text-xs font-medium tracking-wide text-[#26352F] transition-colors duration-200 hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#A3B18A]"
+                  className="mt-8 inline-flex items-center gap-2.5 bg-[#F4F1EA] px-6 py-3 text-xs font-medium tracking-wide text-[#0A0F12] transition-colors duration-200 hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#38BDF8]"
                 >
                   Enter Elevation Explorer
                   <ArrowDownRight className="h-4 w-4" />

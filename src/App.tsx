@@ -100,7 +100,7 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-[#0A0F12] text-[#F4F1EA]">
+    <div className="min-h-screen bg-[#EAF2F5] text-[#18313D]">
       <Navbar onOpenTools={() => scrollToId('calculators')} />
 
       <main>

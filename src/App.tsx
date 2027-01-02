@@ -123,7 +123,7 @@ export default function App() {
         <WorkflowsAndPlans
           activeTool={activeTool}
           onChangeTool={setActiveTool}
-          onSelectPlan={handleInquireTopic}
+          onSelectPlan={() => window.location.assign('https://civil-ai.pages.dev/premium-workspace.html')}
           onInquireWorkflow={handleInquireTopic}
         />
 

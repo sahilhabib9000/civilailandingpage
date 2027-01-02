@@ -827,14 +827,14 @@ export default function LiveBuilding3D({
   return (
     <section
       id="live-building"
-      className="no-print relative border-t border-white/10 bg-[#EAF2F5]"
+      className="no-print relative border-t border-white/10 bg-[#0A0F12]"
     >
       <div className="relative h-[86vh] min-h-[620px] max-h-[960px] w-full overflow-hidden bg-[#0c1726]">
         {/* Dedicated empty WebGL mount ref container */}
         <div ref={mountRef} className="absolute inset-0 h-full w-full" />
 
         {webglError && (
-          <div className="absolute inset-0 flex items-center justify-center bg-[#EAF2F5] px-6 text-center">
+          <div className="absolute inset-0 flex items-center justify-center bg-[#0A0F12] px-6 text-center">
             <p className="max-w-md text-sm text-[#CBD4DA]">
               WebGL is unavailable in this browser context. Please continue to the
               Interactive Elevation &amp; Floor Plate Explorer below.
@@ -843,11 +843,11 @@ export default function LiveBuilding3D({
         )}
 
         {/* Minimal Top-Left Spec Overlay (solid rgba, NO backdrop-filter over WebGL) */}
-        <div className="pointer-events-none absolute left-5 top-20 z-10 max-w-sm border border-white/12 bg-[#F4F7F8]/82 p-5 sm:left-8 lg:left-12">
+        <div className="pointer-events-none absolute left-5 top-20 z-10 max-w-sm border border-white/12 bg-[#070B0E]/82 p-5 sm:left-8 lg:left-12">
           <p className="font-mono text-[11px] tracking-[0.16em] text-[#7DD3FC]">
             {Math.round(progress)}% · {stageInfo.label}
           </p>
-          <h2 className="mt-1.5 font-serif text-2xl font-normal text-[#18313D] sm:text-3xl">
+          <h2 className="mt-1.5 font-serif text-2xl font-normal text-[#F4F1EA] sm:text-3xl">
             {stageInfo.headline}
           </h2>
           <p className="mt-2 text-xs leading-relaxed text-[#CBD4DA]">
@@ -856,17 +856,17 @@ export default function LiveBuilding3D({
           <div className="mt-4 grid grid-cols-3 gap-3 border-t border-white/12 pt-3 font-mono text-[11px] tabular-nums">
             <div>
               <span className="block text-[#8E9BA3]">Floors</span>
-              <span className="text-[#18313D]">
+              <span className="text-[#F4F1EA]">
                 {builtFloors}/{TOTAL_FLOORS}
               </span>
             </div>
             <div>
               <span className="block text-[#8E9BA3]">Concrete</span>
-              <span className="text-[#18313D]">{estConcreteM3} m³</span>
+              <span className="text-[#F4F1EA]">{estConcreteM3} m³</span>
             </div>
             <div>
               <span className="block text-[#8E9BA3]">Steel</span>
-              <span className="text-[#18313D]">{estSteelTonnes} t</span>
+              <span className="text-[#F4F1EA]">{estSteelTonnes} t</span>
             </div>
           </div>
         </div>
@@ -876,7 +876,7 @@ export default function LiveBuilding3D({
           <button
             type="button"
             onClick={onJumpToExplorer}
-            className="border border-white/25 bg-[#F4F7F8]/82 px-4 py-2 text-xs font-medium text-[#18313D] transition-colors hover:bg-[#18313D] hover:text-[#FFFFFF]"
+            className="border border-white/25 bg-[#070B0E]/82 px-4 py-2 text-xs font-medium text-[#F4F1EA] transition-colors hover:bg-[#F4F1EA] hover:text-[#0A0F12]"
           >
             Inspect {buildingMeta.name} Plans ↓
           </button>
@@ -888,7 +888,7 @@ export default function LiveBuilding3D({
             <button
               type="button"
               onClick={() => setControlsOpen((v) => !v)}
-              className="inline-flex items-center gap-1.5 border border-b-0 border-white/15 bg-[#F4F7F8]/88 px-3.5 py-1.5 text-[11px] font-medium text-[#CBD4DA] transition-colors hover:text-white"
+              className="inline-flex items-center gap-1.5 border border-b-0 border-white/15 bg-[#070B0E]/88 px-3.5 py-1.5 text-[11px] font-medium text-[#CBD4DA] transition-colors hover:text-white"
             >
               {controlsOpen ? (
                 <>
@@ -905,7 +905,7 @@ export default function LiveBuilding3D({
           </div>
 
           {controlsOpen && (
-            <div className="border border-white/15 bg-[#F4F7F8]/90 px-4 py-3.5 sm:px-6 sm:py-4">
+            <div className="border border-white/15 bg-[#070B0E]/90 px-4 py-3.5 sm:px-6 sm:py-4">
               <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-5">
                 <button
                   type="button"
@@ -957,7 +957,7 @@ export default function LiveBuilding3D({
                     onClick={() =>
                       setLighting((m) => (m === 'twilight' ? 'daylight' : 'twilight'))
                     }
-                    className="inline-flex items-center gap-1.5 border border-white/20 px-3 py-2 text-xs text-[#18313D] transition-colors hover:bg-white/10 whitespace-nowrap shrink-0"
+                    className="inline-flex items-center gap-1.5 border border-white/20 px-3 py-2 text-xs text-[#F4F1EA] transition-colors hover:bg-white/10 whitespace-nowrap shrink-0"
                     aria-label="Toggle daylight or twilight lighting"
                   >
                     {lighting === 'twilight' ? (
@@ -998,7 +998,7 @@ export default function LiveBuilding3D({
                       className={`text-[11px] transition-colors whitespace-nowrap shrink-0 ${
                         Math.abs(progress - btn.value) < 8
                           ? 'font-medium text-[#7DD3FC]'
-                          : 'text-[#8E9BA3] hover:text-[#18313D]'
+                          : 'text-[#8E9BA3] hover:text-[#F4F1EA]'
                       }`}
                     >
                       {btn.label}
